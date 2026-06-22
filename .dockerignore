@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.so
+.env
+.venv/
+venv/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.log
+.git/
+.gitignore
+README.md
+AGENTS.md
+Dockerfile
+start.bat

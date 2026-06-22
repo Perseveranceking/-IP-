@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Environment
+.env
+.venv/
+venv/
+
+# Database & logs
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Assets that should not be committed
+asset_management.db
+server_error.log
